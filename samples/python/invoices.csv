@@ -1,0 +1,5 @@
+invoice_id,client,amount,currency,status
+INV-001,Acme,120.50,USD,paid
+INV-002,Northwind,80.00,USD,unpaid
+INV-003,Globex,200.00,EUR,paid
+INV-004,Initech,50.00,USD,unpaid
